@@ -1,0 +1,5 @@
+com\loyality\tracker\Aman_Prakash\service\CustomerServiceTests.class
+com\loyality\tracker\Aman_Prakash\AmanPrakashApplicationTests.class
+com\loyality\tracker\Aman_Prakash\controller\CustomerControllerTests.class
+com\loyality\tracker\Aman_Prakash\repo\CustomerRepositoryTest.class
+com\loyality\tracker\Aman_Prakash\service\EventSourcingIntegrityTest.class
